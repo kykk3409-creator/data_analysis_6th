@@ -22,3 +22,9 @@ print("이상값:", 86)
 print("정상 온도 평균:", (70 + 72 + 71 + 86) / 4)
 print("이상값의 온도 변화량:", 86 - (70 + 72 + 71) / 3)
 print("============================")
+
+# git add code/01_python_intro.py(설정한 폴더 내 특정 파일)
+# git add . (설정한 폴더 내 모든 파일)
+# git commit -m "commit message(수정한 파일의 내용 설명)"
+# git push origin main (원격 저장소에 커밋 내역 동기화)
+# git push (두 번째 부터 commit한 내용 동기화)
