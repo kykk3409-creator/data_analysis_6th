@@ -28,3 +28,5 @@ print("============================")
 # git commit -m "commit message(수정한 파일의 내용 설명)"
 # git push origin main (원격 저장소에 커밋 내역 동기화)
 # git push (두 번째 부터 commit한 내용 동기화)
+
+# 오늘은 등운동
