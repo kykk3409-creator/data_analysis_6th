@@ -16,7 +16,7 @@ print(text.count("_"))
 # 실습 4
 texting = "temp_2024"
 print(texting.find("_"), "/", texting.find("a"))
-
+print("sss :", texting.find("2"))
 
 # 실습 5
 file = "sensor_log.csv"
