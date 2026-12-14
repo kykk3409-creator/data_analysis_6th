@@ -35,10 +35,11 @@ count = len(result)
 result_list = result.replace("", ",").split(
     ","
 )  #! ['P', 'P', 'F' ...] : 공백 없음 따라서 한개의 문자
+# ? 굳이 list로 나누어 진행할 필요 없음 / str의 index 활용하면 개수 및 위치 찾는 것이 가능
 success = result_list.count("P")
 fail = result_list.count("F")
 fail_percent = float(fail) / float(count) * 100
-first_fail = result.find("F")
+first_fail = result.find("F") + 1
 are_fail = "FF" in result
 test = fail_percent >= 30 or are_fail == True
 
